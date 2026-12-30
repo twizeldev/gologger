@@ -119,4 +119,10 @@ go test -race ./...
 
 ## Licence
 
-No licence has been selected for this repository yet. Add a licence before publishing if you want others to have explicit permission to use, modify and redistribute the package.
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
+
+You may use, modify, and distribute this software under the terms of the AGPL-3.0 licence.
+
+See the [LICENSE](LICENSE) file for the full licence text.
+
+For more information, visit the [GNU AGPL v3.0](https://www.gnu.org/licenses/agpl-3.0.html).
